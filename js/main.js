@@ -2,7 +2,7 @@
    AIHRAA site settings — EDIT THESE before going live
    ============================================================ */
 const AIHRAA = {
-  whatsapp: "919999999999",          // TODO: country code + number, digits only
+  whatsapp: "919718094493",          // country code + number, digits only
   email: "info@aihraa.org",          // TODO: official email
 };
 
