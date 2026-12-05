@@ -1,9 +1,9 @@
 /* ============================================================
-   AIHRAA site settings — EDIT THESE before going live
+   AIHRAA site settings
    ============================================================ */
 const AIHRAA = {
   whatsapp: "919718094493",          // country code + number, digits only
-  email: "info@aihraa.org",          // TODO: official email
+  email: "info@aihraa.org",
 };
 
 document.addEventListener("DOMContentLoaded", () => {
