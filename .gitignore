@@ -4,3 +4,14 @@ assets/Website Design Idea_files/
 assets/doc.docx
 assets/~$*
 pamplet.jpeg
+
+# OS files
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Editor / tool settings
+.vscode/
+.idea/
+.claude/
+*.log
