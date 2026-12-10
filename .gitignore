@@ -15,3 +15,11 @@ desktop.ini
 .idea/
 .claude/
 *.log
+
+# Original full-size team photos (website uses the cropped copies in assets/team/)
+assets/ahsan.jpeg
+assets/Arif.jpeg
+assets/huzaifa.jpeg
+assets/Nitin.jpeg
+assets/Rashid.jpeg
+assets/shailesh.jpeg
